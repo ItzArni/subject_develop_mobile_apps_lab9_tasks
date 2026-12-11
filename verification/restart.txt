@@ -1,0 +1,2 @@
+Real UI check: task created; process force-stopped and reopened. Task title/description retained. Last selected date 13.12.2026 and alphabetical sorting restored from DataStore. Calendar opened and screenshot captured.
+Calendar selection additionally verified: 14.12.2026 selected, restored after force-stop/relaunch. Final screenshots from final APK.
